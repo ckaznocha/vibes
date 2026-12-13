@@ -19,8 +19,8 @@ those miss or to give the human a heads-up before either job runs.
    consumers — anything it imports at runtime must be a `dependency`, not a
    `devDependency`, or the published package will be broken for consumers. Check that
    project's `package.json` `dependencies` against what its `src/` actually imports.
-3. **Known vulnerabilities.** Run `osv-scanner scan -r .` (installed at
-   `/Users/clifton/bin/osv-scanner`) and check whether the new/changed package introduces
+3. **Known vulnerabilities.** Run `osv-scanner scan -r .` (pinned in
+   `mise.toml`) and check whether the new/changed package introduces
    a new finding compared to `git show HEAD:pnpm-lock.yaml` scanned the same way.
 4. **License compatibility.** Check the affected project's `package.json` `license` field
    — flag any new dependency with a copyleft license (GPL, AGPL) or no declared license
